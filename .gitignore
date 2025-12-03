@@ -1,0 +1,11 @@
+# Ignore the secret seed
+encrypted_seed.txt
+
+
+# Ignore python cache and env
+__pycache__/
+venv/
+.env
+
+# Ignore python files
+generate_proof.py
